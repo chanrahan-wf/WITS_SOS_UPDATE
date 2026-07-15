@@ -1,0 +1,14 @@
+---
+description: Guide for suggesting WITS Update topics from the compiled library
+globs: output/wits-update-library.md
+alwaysApply: false
+---
+
+# WITS Update topic suggestions
+
+When the user asks for WITS Update topic ideas, writing suggestions, or coverage analysis:
+
+1. Read `output/wits-update-library.md` (refresh with `python main.py compile` if stale)
+2. Use the prompt in `prompts/suggest-topics.md` as the analysis framework
+3. Ground all suggestions in actual content from past updates — cite specific weeks where relevant
+4. Prioritize gaps, follow-ups, and underdeveloped threads over generic ideas
